@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  },
+  "scripts": {}
+}
